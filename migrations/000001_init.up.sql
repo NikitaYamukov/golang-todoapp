@@ -3,8 +3,8 @@ CREATE SCHEMA todoapp;
 CREATE TABLE todoapp.users (
     id SERIAL PRIMARY KEY,
     version BIGINT NOT NULL DEFAULT 1,
-    fullname VARCHAR(100) NOT NULL CHECK (char_length(fullname) BETWEEN 3 AND 100),
-    phone_number VARCHAR(15) CHECK (
+    full_name VARCHAR(100) NOT NULL CHECK (char_length(full_name) BETWEEN 3 AND 100),
+    phone_number VARCHAR(16) CHECK (
         phone_number ~ '^\+[0-9]{10,15}$'
     )
 );
